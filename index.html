@@ -13,6 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="フリックバスター">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)document.documentElement.classList.add('pwa')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
 <style>
@@ -29,6 +30,7 @@ body{background:var(--o);color:var(--o);font:16px/1.5 var(--fb);user-select:none
 button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
 #app{position:fixed;inset:0;max-width:520px;margin:0 auto;overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 62%)}
+.pwa,.pwa body{height:100vh}.pwa #app{bottom:auto;height:100vh}
 .screen{position:absolute;inset:0;display:none;flex-direction:column;padding-top:env(safe-area-inset-top)}
 .screen.on{display:flex}
 .ol{color:#fff;text-shadow:-3px -3px 0 var(--o),3px -3px 0 var(--o),-3px 3px 0 var(--o),3px 3px 0 var(--o),0 -4px 0 var(--o),0 4px 0 var(--o),-4px 0 0 var(--o),4px 0 0 var(--o),0 9px 0 var(--o)}
